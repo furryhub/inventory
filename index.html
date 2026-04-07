@@ -59,25 +59,10 @@
     margin-bottom: 1.25rem;
   }
 
-  .logo-dot {
-    width: 8px; height: 8px;
-    background: #5EC4A5;
-    border-radius: 50%;
-  }
+  .logo-dot { width: 8px; height: 8px; background: #5EC4A5; border-radius: 50%; }
 
-  .page-header h1 {
-    font-size: 28px;
-    font-weight: 700;
-    color: var(--neutral-900);
-    line-height: 1.2;
-    margin-bottom: 0.5rem;
-  }
-
-  .page-header p {
-    font-size: 14px;
-    color: var(--neutral-500);
-    line-height: 1.6;
-  }
+  .page-header h1 { font-size: 28px; font-weight: 700; color: var(--neutral-900); line-height: 1.2; margin-bottom: 0.5rem; }
+  .page-header p { font-size: 14px; color: var(--neutral-500); line-height: 1.6; }
 
   .card {
     background: var(--white);
@@ -115,9 +100,7 @@
     gap: 8px;
   }
 
-  .mode-btn .btn-icon {
-    font-size: 16px;
-  }
+  .mode-btn .btn-icon { font-size: 16px; }
 
   .mode-btn.active-sent {
     background: var(--white);
@@ -145,27 +128,11 @@
 
   form { padding: 1.25rem; }
 
-  .form-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-  }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 
-  .field {
-    margin-bottom: 14px;
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-  }
+  .field { margin-bottom: 14px; display: flex; flex-direction: column; gap: 6px; }
 
-  label {
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--neutral-500);
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-  }
-
+  label { font-size: 12px; font-weight: 600; color: var(--neutral-500); text-transform: uppercase; letter-spacing: 0.06em; }
   label span.req { color: #E24B4A; margin-left: 2px; }
 
   input[type="text"], input[type="number"], input[type="datetime-local"] {
@@ -195,18 +162,8 @@
   }
 
   .search-wrapper { position: relative; }
-
   .search-wrapper input { padding-right: 36px; }
-
-  .search-icon {
-    position: absolute;
-    right: 12px;
-    top: 50%;
-    transform: translateY(-50%);
-    color: var(--neutral-300);
-    pointer-events: none;
-    font-size: 14px;
-  }
+  .search-icon { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: var(--neutral-300); pointer-events: none; font-size: 14px; }
 
   .dropdown-list {
     position: absolute;
@@ -236,60 +193,16 @@
   }
 
   .dropdown-item:hover, .dropdown-item.highlighted { background: var(--neutral-100); }
-
-  .dropdown-item .item-dot {
-    width: 6px; height: 6px;
-    border-radius: 50%;
-    background: var(--neutral-300);
-    flex-shrink: 0;
-  }
-
+  .dropdown-item .item-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--neutral-300); flex-shrink: 0; }
   .dropdown-item.add-new { color: var(--neutral-500); font-style: italic; }
   .dropdown-item.add-new .item-dot { background: transparent; border: 1.5px dashed var(--neutral-300); }
 
   .qty-wrapper { position: relative; }
-
   .qty-wrapper input { padding-right: 50px; }
+  .qty-unit { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); font-size: 11px; font-weight: 600; color: var(--neutral-500); text-transform: uppercase; letter-spacing: 0.04em; pointer-events: none; }
 
-  .qty-unit {
-    position: absolute;
-    right: 12px;
-    top: 50%;
-    transform: translateY(-50%);
-    font-size: 11px;
-    font-weight: 600;
-    color: var(--neutral-500);
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    pointer-events: none;
-  }
-
-  .inventory-badge {
-    background: var(--neutral-100);
-    border: 1.5px dashed var(--neutral-300);
-    border-radius: var(--radius-sm);
-    padding: 12px 14px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-
-  .inventory-badge .inv-label { font-size: 12px; color: var(--neutral-500); }
-
-  .inventory-badge .inv-count {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 20px;
-    font-weight: 500;
-    color: var(--neutral-900);
-  }
-
-  .inventory-badge .inv-count small {
-    font-size: 11px;
-    font-weight: 400;
-    color: var(--neutral-500);
-    margin-left: 4px;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-  }
+  .divider { height: 1px; background: var(--neutral-100); margin: 0.5rem 0 1rem; }
+  .section-title { font-size: 11px; font-weight: 700; color: var(--neutral-500); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 12px; }
 
   .submit-btn {
     width: 100%;
@@ -308,21 +221,10 @@
   }
 
   .submit-btn:active { transform: scale(0.99); }
-
-  .submit-btn.sent-btn {
-    background: var(--sent-primary);
-    color: white;
-  }
-
+  .submit-btn.sent-btn { background: var(--sent-primary); color: white; }
   .submit-btn.sent-btn:hover { background: #C05615; }
-
-  .submit-btn.recv-btn {
-    background: var(--recv-primary);
-    color: white;
-  }
-
+  .submit-btn.recv-btn { background: var(--recv-primary); color: white; }
   .submit-btn.recv-btn:hover { background: #16694F; }
-
   .submit-btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
 
   .status-msg {
@@ -339,157 +241,6 @@
   .status-msg.success { background: #E8F7F3; color: #1A7A5E; display: flex; }
   .status-msg.error { background: #FCEBEB; color: #A32D2D; display: flex; }
   .status-msg.loading { background: var(--neutral-100); color: var(--neutral-500); display: flex; }
-
-  .divider {
-    height: 1px;
-    background: var(--neutral-100);
-    margin: 0.5rem 0 1rem;
-  }
-
-  .section-title {
-    font-size: 11px;
-    font-weight: 700;
-    color: var(--neutral-500);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    margin-bottom: 12px;
-  }
-
-  /* Setup Panel */
-  .setup-card {
-    background: var(--white);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-    width: 100%;
-    max-width: 520px;
-    margin-top: 16px;
-    overflow: hidden;
-  }
-
-  .setup-header {
-    padding: 14px 18px;
-    background: var(--neutral-900);
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    cursor: pointer;
-    user-select: none;
-  }
-
-  .setup-header h3 { font-size: 14px; font-weight: 600; display: flex; align-items: center; gap: 8px; }
-
-  .setup-header .badge {
-    background: rgba(255,255,255,0.15);
-    font-size: 10px;
-    font-weight: 700;
-    padding: 3px 8px;
-    border-radius: 999px;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-  }
-
-  .setup-chevron { transition: transform 0.2s; font-size: 12px; opacity: 0.6; }
-  .setup-chevron.open { transform: rotate(180deg); }
-
-  .setup-body { padding: 18px; display: none; }
-  .setup-body.open { display: block; }
-
-  .setup-step {
-    display: flex;
-    gap: 12px;
-    margin-bottom: 18px;
-  }
-
-  .step-num {
-    width: 24px; height: 24px;
-    border-radius: 50%;
-    background: var(--neutral-900);
-    color: white;
-    font-size: 12px;
-    font-weight: 700;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    margin-top: 1px;
-  }
-
-  .step-content h4 { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
-  .step-content p { font-size: 13px; color: var(--neutral-500); line-height: 1.5; margin-bottom: 8px; }
-
-  .code-block {
-    background: #1A1D24;
-    border-radius: var(--radius-sm);
-    padding: 14px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11.5px;
-    line-height: 1.7;
-    color: #C8D0E0;
-    overflow-x: auto;
-    white-space: pre;
-    margin-top: 8px;
-    position: relative;
-  }
-
-  .code-block .kw { color: #89DDFF; }
-  .code-block .str { color: #C3E88D; }
-  .code-block .cm { color: #546E7A; font-style: italic; }
-  .code-block .fn { color: #82AAFF; }
-
-  .copy-btn {
-    position: absolute;
-    top: 8px; right: 8px;
-    background: rgba(255,255,255,0.1);
-    border: 1px solid rgba(255,255,255,0.15);
-    border-radius: 6px;
-    color: #C8D0E0;
-    font-size: 11px;
-    font-family: inherit;
-    font-weight: 500;
-    padding: 4px 10px;
-    cursor: pointer;
-    transition: background 0.15s;
-  }
-
-  .copy-btn:hover { background: rgba(255,255,255,0.18); }
-
-  .url-field {
-    display: flex;
-    gap: 8px;
-    margin-top: 8px;
-  }
-
-  .url-field input {
-    flex: 1;
-    padding: 10px 12px;
-    border: 1.5px solid var(--neutral-300);
-    border-radius: var(--radius-sm);
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 12px;
-    color: var(--neutral-700);
-    outline: none;
-  }
-
-  .url-field input:focus { border-color: var(--neutral-900); }
-
-  .url-field button {
-    padding: 10px 16px;
-    background: var(--neutral-900);
-    color: white;
-    border: none;
-    border-radius: var(--radius-sm);
-    font-family: inherit;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
-    white-space: nowrap;
-    transition: background 0.15s;
-  }
-
-  .url-field button:hover { background: #2D3142; }
-
-  .url-saved { font-size: 12px; color: var(--recv-primary); font-weight: 500; margin-top: 6px; display: none; }
 
   @media (max-width: 480px) {
     .form-row { grid-template-columns: 1fr; }
@@ -509,7 +260,6 @@
 </div>
 
 <div class="card">
-  <!-- Mode Toggle -->
   <div class="mode-toggle">
     <button class="mode-btn active-sent" id="sentBtn" onclick="setMode('sent')">
       <span class="btn-icon">↑</span> Sent
@@ -525,7 +275,6 @@
       <div class="section-title">Movement Details</div>
     </div>
 
-    <!-- Name + Datetime -->
     <div class="form-row">
       <div class="field">
         <label>Employee Name <span class="req">*</span></label>
@@ -537,7 +286,6 @@
       </div>
     </div>
 
-    <!-- Good Name -->
     <div class="field">
       <label>Good / Product Name <span class="req">*</span></label>
       <div class="search-wrapper">
@@ -546,10 +294,8 @@
         <span class="search-icon">⌕</span>
         <div class="dropdown-list" id="goodDropdown"></div>
       </div>
-      <input type="hidden" id="goodName">
     </div>
 
-    <!-- Quantity + Location -->
     <div class="form-row">
       <div class="field">
         <label>Quantity <span class="req">*</span></label>
@@ -567,7 +313,6 @@
     <div class="divider"></div>
     <div class="section-title">Inventory Count</div>
 
-    <!-- Available count -->
     <div class="field">
       <label>Current Available Stock (after this movement) <span class="req">*</span></label>
       <div class="qty-wrapper">
@@ -576,7 +321,6 @@
       </div>
     </div>
 
-    <!-- Notes -->
     <div class="field">
       <label>Notes (optional)</label>
       <input type="text" id="notes" placeholder="Any additional remarks...">
@@ -590,111 +334,10 @@
   </form>
 </div>
 
-<!-- Setup Panel -->
-<div class="setup-card">
-  <div class="setup-header" onclick="toggleSetup()">
-    <h3>⚙ Setup Instructions <span class="badge">One-Time</span></h3>
-    <span class="setup-chevron" id="setupChevron">▼</span>
-  </div>
-  <div class="setup-body" id="setupBody">
-
-    <div class="setup-step">
-      <div class="step-num">1</div>
-      <div class="step-content">
-        <h4>Create your Google Sheet</h4>
-        <p>Open Google Sheets and create a new spreadsheet. Add these column headers in row 1:</p>
-        <div class="code-block" style="font-size:12px; padding: 10px 14px; white-space: normal; word-break: break-word;">
-Timestamp | Type | Employee | Good Name | Quantity (pcs) | Location | Stock After | Notes
-        </div>
-      </div>
-    </div>
-
-    <div class="setup-step">
-      <div class="step-num">2</div>
-      <div class="step-content">
-        <h4>Open Apps Script</h4>
-        <p>In your Google Sheet, click <strong>Extensions → Apps Script</strong>. Delete any existing code and paste this script:</p>
-        <div class="code-block" id="appsScriptCode">
-<button class="copy-btn" onclick="copyScript()">Copy</button><span class="cm">// Paste this in Google Apps Script (Extensions → Apps Script)</span>
-<span class="kw">function</span> <span class="fn">doPost</span>(e) {
-  <span class="kw">const</span> lock = LockService.<span class="fn">getScriptLock</span>();
-  lock.<span class="fn">waitLock</span>(<span class="str">10000</span>); <span class="cm">// Wait up to 10s to prevent concurrent writes</span>
-
-  <span class="kw">try</span> {
-    <span class="kw">const</span> sheet = SpreadsheetApp
-      .<span class="fn">getActiveSpreadsheet</span>()
-      .<span class="fn">getActiveSheet</span>();
-
-    <span class="kw">const</span> data = JSON.<span class="fn">parse</span>(e.postData.contents);
-
-    sheet.<span class="fn">appendRow</span>([
-      data.timestamp,
-      data.type,
-      data.employee,
-      data.goodName,
-      data.quantity,
-      data.location,
-      data.stockAfter,
-      data.notes || <span class="str">""</span>
-    ]);
-
-    <span class="kw">return</span> ContentService
-      .<span class="fn">createTextOutput</span>(JSON.<span class="fn">stringify</span>({ status: <span class="str">"success"</span> }))
-      .<span class="fn">setMimeType</span>(ContentService.MimeType.JSON);
-
-  } <span class="kw">catch</span> (err) {
-    <span class="kw">return</span> ContentService
-      .<span class="fn">createTextOutput</span>(JSON.<span class="fn">stringify</span>({ status: <span class="str">"error"</span>, message: err.message }))
-      .<span class="fn">setMimeType</span>(ContentService.MimeType.JSON);
-
-  } <span class="kw">finally</span> {
-    lock.<span class="fn">releaseLock</span>();
-  }
-}
-
-<span class="cm">// Also handle OPTIONS preflight for CORS</span>
-<span class="kw">function</span> <span class="fn">doGet</span>(e) {
-  <span class="kw">return</span> ContentService
-    .<span class="fn">createTextOutput</span>(JSON.<span class="fn">stringify</span>({ status: <span class="str">"ok"</span> }))
-    .<span class="fn">setMimeType</span>(ContentService.MimeType.JSON);
-}</div>
-      </div>
-    </div>
-
-    <div class="setup-step">
-      <div class="step-num">3</div>
-      <div class="step-content">
-        <h4>Deploy as Web App</h4>
-        <p>Click <strong>Deploy → New deployment</strong>. Select type <strong>Web app</strong>. Set "Execute as" to <strong>Me</strong> and "Who has access" to <strong>Anyone</strong>. Click Deploy and copy the Web App URL.</p>
-      </div>
-    </div>
-
-    <div class="setup-step">
-      <div class="step-num">4</div>
-      <div class="step-content">
-        <h4>Paste your Web App URL here</h4>
-        <p>The URL is saved locally in your browser so employees don't need to re-enter it.</p>
-        <div class="url-field">
-          <input type="text" id="scriptUrlInput" placeholder="https://script.google.com/macros/s/.../exec">
-          <button onclick="saveScriptUrl()">Save URL</button>
-        </div>
-        <div class="url-saved" id="urlSaved">✓ URL saved — form is ready to use!</div>
-      </div>
-    </div>
-
-    <div class="setup-step">
-      <div class="step-num">5</div>
-      <div class="step-content">
-        <h4>Manage your goods list</h4>
-        <p>Edit the <code>GOODS_LIST</code> array below in the page source to add your products and equipment. This prevents duplicate naming by employees.</p>
-      </div>
-    </div>
-
-  </div>
-</div>
-
 <script>
-  // ─── CONFIG: Edit this list to match your products / equipment ───
+  // ─── CONFIG ───────────────────────────────────────────────────────────────
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxjwHH2hbqfkfknRcGSBNlU30K8gp8kDu9fB7Ths1muiDEnFLlu5-Dr2Q6WeRJaCNV6_A/exec';
+
   const GOODS_LIST = [
     "Steel Pipes (3m)", "Steel Pipes (6m)", "PVC Pipes (2m)",
     "Cement Bags (50kg)", "Sand Bags", "Gravel (cubic m)",
@@ -709,20 +352,18 @@ Timestamp | Type | Employee | Good Name | Quantity (pcs) | Location | Stock Afte
     "First Aid Kits", "Fire Extinguishers", "Safety Signs"
   ];
 
-  // ─── State ───
+  // ─── State ────────────────────────────────────────────────────────────────
   let currentMode = 'sent';
   let highlightedIndex = -1;
   let filteredGoods = [];
-  let scriptUrl = localStorage.getItem('inventoryScriptUrl') || '';
+  let isSubmitting = false;
 
-  // ─── Init ───
+  // ─── Init ─────────────────────────────────────────────────────────────────
   window.addEventListener('DOMContentLoaded', () => {
     updateClock();
     setInterval(updateClock, 1000);
-    if (scriptUrl) {
-      document.getElementById('scriptUrlInput').value = scriptUrl;
-      document.getElementById('urlSaved').style.display = 'block';
-    }
+    document.documentElement.style.setProperty('--accent-color', '#D4651A');
+    document.documentElement.style.setProperty('--accent-glow', 'rgba(212,101,26,0.12)');
     document.addEventListener('click', (e) => {
       if (!e.target.closest('.search-wrapper')) closeDropdown();
     });
@@ -737,7 +378,7 @@ Timestamp | Type | Employee | Good Name | Quantity (pcs) | Location | Stock Afte
       `${days[now.getDay()]} ${pad(now.getDate())} ${months[now.getMonth()]} ${now.getFullYear()}  ${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
   }
 
-  // ─── Mode switching ───
+  // ─── Mode switching ───────────────────────────────────────────────────────
   function setMode(mode) {
     currentMode = mode;
     const sentBtn = document.getElementById('sentBtn');
@@ -769,25 +410,26 @@ Timestamp | Type | Employee | Good Name | Quantity (pcs) | Location | Stock Afte
     clearStatus();
   }
 
-  // ─── Goods searchable dropdown ───
+  // ─── Goods dropdown ───────────────────────────────────────────────────────
   function filterGoods() {
     const val = document.getElementById('goodInput').value.toLowerCase();
     filteredGoods = GOODS_LIST.filter(g => g.toLowerCase().includes(val));
     highlightedIndex = -1;
-    renderDropdown(val);
+    renderDropdown();
   }
 
   function showDropdown() {
     const val = document.getElementById('goodInput').value.toLowerCase();
-    filteredGoods = GOODS_LIST.filter(g => val ? g.toLowerCase().includes(val) : true);
-    renderDropdown(val);
+    filteredGoods = val ? GOODS_LIST.filter(g => g.toLowerCase().includes(val)) : [...GOODS_LIST];
+    renderDropdown();
   }
 
-  function renderDropdown(val) {
+  function renderDropdown() {
+    const typed = document.getElementById('goodInput').value.trim();
     const dd = document.getElementById('goodDropdown');
     dd.innerHTML = '';
-    const items = filteredGoods.slice(0, 12);
-    items.forEach((g, i) => {
+
+    filteredGoods.slice(0, 12).forEach((g, i) => {
       const div = document.createElement('div');
       div.className = 'dropdown-item';
       div.dataset.index = i;
@@ -795,7 +437,8 @@ Timestamp | Type | Employee | Good Name | Quantity (pcs) | Location | Stock Afte
       div.addEventListener('mousedown', (e) => { e.preventDefault(); selectGood(g); });
       dd.appendChild(div);
     });
-    const typed = document.getElementById('goodInput').value.trim();
+
+    // "Add new" option only if typed value doesn't exactly match any existing item
     if (typed && !GOODS_LIST.some(g => g.toLowerCase() === typed.toLowerCase())) {
       const addDiv = document.createElement('div');
       addDiv.className = 'dropdown-item add-new';
@@ -803,12 +446,12 @@ Timestamp | Type | Employee | Good Name | Quantity (pcs) | Location | Stock Afte
       addDiv.addEventListener('mousedown', (e) => { e.preventDefault(); selectGood(typed); });
       dd.appendChild(addDiv);
     }
+
     dd.classList.toggle('open', dd.children.length > 0);
   }
 
   function selectGood(name) {
     document.getElementById('goodInput').value = name;
-    document.getElementById('goodName').value = name;
     closeDropdown();
   }
 
@@ -831,101 +474,28 @@ Timestamp | Type | Employee | Good Name | Quantity (pcs) | Location | Stock Afte
       updateHighlight(items);
     } else if (e.key === 'Enter' && highlightedIndex >= 0) {
       e.preventDefault();
-      selectGood(items[highlightedIndex].textContent.replace(/^./, '').trim());
+      // Strip the leading dot character from item text
+      selectGood(items[highlightedIndex].textContent.replace(/^\s*.\s*/, '').replace('Add "', '').replace('" as new item', '').trim());
     } else if (e.key === 'Escape') {
       closeDropdown();
     }
   }
 
   function updateHighlight(items) {
-    items.forEach((item, i) => {
-      item.classList.toggle('highlighted', i === highlightedIndex);
-    });
+    items.forEach((item, i) => item.classList.toggle('highlighted', i === highlightedIndex));
   }
 
-  // ─── Setup ───
-  function toggleSetup() {
-    const body = document.getElementById('setupBody');
-    const chevron = document.getElementById('setupChevron');
-    body.classList.toggle('open');
-    chevron.classList.toggle('open');
-  }
-
-  function saveScriptUrl() {
-    const url = document.getElementById('scriptUrlInput').value.trim();
-    if (!url.startsWith('https://script.google.com')) {
-      alert('Please enter a valid Google Apps Script URL starting with https://script.google.com');
-      return;
-    }
-    scriptUrl = url;
-    localStorage.setItem('inventoryScriptUrl', url);
-    document.getElementById('urlSaved').style.display = 'block';
-  }
-
-  function copyScript() {
-    const code = `// Paste this in Google Apps Script (Extensions → Apps Script)
-function doPost(e) {
-  const lock = LockService.getScriptLock();
-  lock.waitLock(10000);
-
-  try {
-    const sheet = SpreadsheetApp
-      .getActiveSpreadsheet()
-      .getActiveSheet();
-
-    const data = JSON.parse(e.postData.contents);
-
-    sheet.appendRow([
-      data.timestamp,
-      data.type,
-      data.employee,
-      data.goodName,
-      data.quantity,
-      data.location,
-      data.stockAfter,
-      data.notes || ""
-    ]);
-
-    return ContentService
-      .createTextOutput(JSON.stringify({ status: "success" }))
-      .setMimeType(ContentService.MimeType.JSON);
-
-  } catch (err) {
-    return ContentService
-      .createTextOutput(JSON.stringify({ status: "error", message: err.message }))
-      .setMimeType(ContentService.MimeType.JSON);
-
-  } finally {
-    lock.releaseLock();
-  }
-}
-
-function doGet(e) {
-  return ContentService
-    .createTextOutput(JSON.stringify({ status: "ok" }))
-    .setMimeType(ContentService.MimeType.JSON);
-}`;
-    navigator.clipboard.writeText(code).then(() => {
-      const btn = document.querySelector('.copy-btn');
-      btn.textContent = 'Copied!';
-      setTimeout(() => { btn.textContent = 'Copy'; }, 2000);
-    });
-  }
-
-  // ─── Form submission ───
+  // ─── Form submission ──────────────────────────────────────────────────────
   async function handleSubmit(e) {
     e.preventDefault();
 
-    const goodName = document.getElementById('goodName').value ||
-                     document.getElementById('goodInput').value.trim();
+    // Prevent double-submission
+    if (isSubmitting) return;
+
+    const goodName = document.getElementById('goodInput').value.trim();
 
     if (!goodName) {
       showStatus('error', 'Please select or enter a good / product name.');
-      return;
-    }
-
-    if (!scriptUrl) {
-      showStatus('error', 'Google Sheet not connected. Please complete Setup Instructions below.');
       return;
     }
 
@@ -937,30 +507,33 @@ function doGet(e) {
       type: currentMode === 'sent' ? 'SENT' : 'RECEIVED',
       employee: document.getElementById('empName').value.trim(),
       goodName: goodName,
-      quantity: parseInt(document.getElementById('quantity').value),
+      quantity: parseInt(document.getElementById('quantity').value, 10),
       location: document.getElementById('location').value.trim(),
-      stockAfter: parseInt(document.getElementById('stockAfter').value),
+      stockAfter: parseInt(document.getElementById('stockAfter').value, 10),
       notes: document.getElementById('notes').value.trim()
     };
 
+    isSubmitting = true;
     const btn = document.getElementById('submitBtn');
     btn.disabled = true;
     showStatus('loading', 'Saving to Google Sheet…');
 
     try {
-      const response = await fetch(scriptUrl, {
+      await fetch(SCRIPT_URL, {
         method: 'POST',
         mode: 'no-cors',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
       });
 
+      // no-cors returns opaque response — we assume success if no network error thrown
       showStatus('success',
         `✓ ${payload.type} movement logged — ${payload.quantity} pcs of "${payload.goodName}" recorded successfully.`);
       resetForm();
     } catch (err) {
       showStatus('error', 'Network error. Check your internet connection and try again.');
     } finally {
+      isSubmitting = false;
       btn.disabled = false;
     }
   }
@@ -968,7 +541,6 @@ function doGet(e) {
   function resetForm() {
     document.getElementById('empName').value = '';
     document.getElementById('goodInput').value = '';
-    document.getElementById('goodName').value = '';
     document.getElementById('quantity').value = '';
     document.getElementById('location').value = '';
     document.getElementById('stockAfter').value = '';
@@ -986,10 +558,6 @@ function doGet(e) {
     el.className = 'status-msg';
     el.textContent = '';
   }
-
-  // Init accent color
-  document.documentElement.style.setProperty('--accent-color', '#D4651A');
-  document.documentElement.style.setProperty('--accent-glow', 'rgba(212,101,26,0.12)');
 </script>
 </body>
 </html>
